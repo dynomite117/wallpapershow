@@ -1,0 +1,15 @@
+[Unit]
+Description=Raspberry Pi Wallpaper Show
+After=graphical.target
+
+[Service]
+Type=simple
+User=pi
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=/home/pi/.Xauthority"
+ExecStart=/usr/local/bin/wallpaper_show
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=graphical.target

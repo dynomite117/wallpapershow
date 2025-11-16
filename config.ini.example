@@ -1,0 +1,12 @@
+[wallpaper_show]
+# Directory containing images to display
+# Default: ~/Pictures
+images_dir = ~/Pictures
+
+# Duration to display each image (in seconds)
+# Default: 10
+duration = 10
+
+# Search subdirectories for images
+# Default: false
+recursive = false
